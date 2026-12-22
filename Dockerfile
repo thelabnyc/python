@@ -1,5 +1,5 @@
 ARG BASE_IMAGE=python
-ARG PYTHON_VERSION="3.14@sha256:6e0ded1be251c2867fe9707635a10ba2ea53a32b34f54a5dbb5abfd173309803"
+ARG PYTHON_VERSION="3.14@sha256:bc8edbf3f626229631e7e47125380d510ac0388948aba83a9bfa0da98d4452a8"
 FROM ${BASE_IMAGE}:${PYTHON_VERSION} AS python
 
 # So a swapped package needs a TLS break, not just an apt signature-check bug
